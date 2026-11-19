@@ -71,6 +71,11 @@ harness = false
 required-features = ["analysis"]
 
 [[bench]]
+name = "link_budget"
+harness = false
+required-features = ["analysis", "comms", "itur"]
+
+[[bench]]
 name = "imaging"
 harness = false
 required-features = ["imaging"]
@@ -88,6 +93,10 @@ harness = false
 name = "trajectory"
 harness = false
 required-features = ["analysis"]
+
+[[example]]
+name = "coordinate_transformation"
+required-features = ["orbits"]
 
 [[example]]
 name = "iss"
